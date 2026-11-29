@@ -1,0 +1,18 @@
+# ModelSim / QuestaSim build and simulation artifacts
+sim/work/
+sim/vsim.dbg
+sim/vsim.wlf
+sim/*.wlf
+sim/transcript
+sim/modelsim.ini
+sim/*.ini
+sim/*.ucdb
+sim/*.log
+sim/log/
+sim/run_test.v
+sim/coverage/
+
+# OS / Editor
+.DS_Store
+*.swp
+*~
