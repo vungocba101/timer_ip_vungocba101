@@ -87,12 +87,6 @@ Verification follows a plan-driven flow: write the plan, build the testbench, cr
 - **13/13 testcases pass** in the full regression.
 - **100% code coverage after exclusion.**
 
-<!-- Add a screenshot of the coverage report here, for example:
-![Coverage report](docs/coverage_report.png)
-Also list any RTL bugs found and fixed during verification, for example:
-- Bug 1: <short description, root cause, fix>
--->
-
 ## Directory Structure
 
 ```text
