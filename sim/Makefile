@@ -1,6 +1,4 @@
 ####################################################################
-#This file created by Huy Nguyen
-#Updated date: 6/30/2019
 #Example run string: make TESTNAME={name_of_testcase} {optional}
 #                    make TESTNAME=counter_test all
 ####################################################################
